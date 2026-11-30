@@ -7,12 +7,13 @@ bibentry(
     person("Kim-Anh", "L\\enc{\\^e}{e} Cao"),
     person("Jiadong", "Mao")
   ),
-  journal = "bioRxiv",
+  journal = "Bioinformatics",
   year = "2026",
-  pages = "2026.01.12.698985",
-  doi = "10.64898/2026.01.12.698985",
-  url = "https://www.biorxiv.org/content/10.64898/2026.01.12.698985v1",
-  note = "Preprint"
+  volume = "42",
+  number = "8",
+  pages = "btag615",
+  doi = "10.1093/bioinformatics/btag615",
+  url = "https://doi.org/10.1093/bioinformatics/btag615"
 )
 
 bibentry(
