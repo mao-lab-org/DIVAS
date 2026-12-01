@@ -91,8 +91,6 @@ If you use DIVAS, please cite the published article:
 
 Sun, Y., Marron, J. S., Lê Cao, K.-A., & Mao, J. (2026). DIVAS: an R package for identifying shared and individual variations of multiomics data. *Bioinformatics*, 42(8), btag615. https://doi.org/10.1093/bioinformatics/btag615
 
-The package citation is also available in R with `citation("DIVAS")` and on the [Authors and Citation](https://byronsyun.github.io/DIVAS/authors.html#citation) page.
-
 ## Developers
 
 * **[Jiadong Mao](https://github.com/jiadongm)** - *Lead Developer, Maintainer*
