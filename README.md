@@ -12,7 +12,7 @@
 
 We provide an R implementation of DIVAS (Prothero et al., 2024), a statistical method for multi-modal data integration. Via statistical analysis of subspaces, DIVAS identifies joint, partially shared, and individual variation across multiple data blocks in a completely data-driven way. In addition to translating the original MATLAB implementation into an accessible R package, we also provide visualization tools and worked examples for exploring DIVAS results in practice.
 
-**Documentation website**: [https://byronsyun.github.io/DIVAS/](https://byronsyun.github.io/DIVAS/)
+**Documentation website**: [COVID-19 multiomics](https://byronsyun.github.io/DIVAS_COVID19_CaseStudy/); [two other cases](https://mao-lab-org.github.io/DIVAS/)
 
 ## Installation
 
